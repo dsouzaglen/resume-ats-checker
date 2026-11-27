@@ -17,6 +17,8 @@
 **ResumeSignal** is a fair, privacy-first ATS resume checker with keyword matching and actionable feedback. It compares a resume against a job description and gives a transparent **0–100 score** — showing exactly how the score is built, instead of a black-box number that exists to sell a product.
 
 - **Live demo:** https://dsouzaglen.github.io/resume-ats-checker/
+
+[![Open the live demo — ResumeSignal, fair ATS resume checker](./visit-demo.svg)](https://dsouzaglen.github.io/resume-ats-checker/)
 - **Stack:** a single `index.html` — no build step, no backend, no database
 - **Privacy:** no sign-up, no resume storage — everything is processed in your browser
 
@@ -38,6 +40,19 @@
 | Evidence check | **30 action verbs** (Analyzed, Built, Improved, Resolved…) and measurable-evidence detection — numbers, %, counts |
 | Actionable output | Score ring, 4-part breakdown bars, matched / missing keyword chips, top **5 priorities** and top **5 strengths** |
 | Built-in SOC sample | **"Try SOC sample"** loads a SOC resume and a Junior SOC Analyst job description to try instantly |
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="./thumb-keyword-match.svg" width="100%" alt="Keyword Match — up to 24 terms, 34 phrases, alias credit 0.72, stem 0.82" /><br />
+      <strong>Keyword Match</strong> · up to 24 terms · 34 phrases
+    </td>
+    <td width="50%" valign="top">
+      <img src="./thumb-score.svg" width="100%" alt="Transparent 0-100 Score — weights 35, 25, 25, 15, capped 12-98" /><br />
+      <strong>Transparent 0–100 Score</strong> · 35 / 25 / 25 / 15
+    </td>
+  </tr>
+</table>
 
 ## How the score is built
 
